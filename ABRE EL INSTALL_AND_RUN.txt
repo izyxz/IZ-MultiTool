@@ -1,0 +1,3 @@
+Ejecuta el archivo Install_and_Run.py
+
+por cierto, debes de tener instalado Python para poder utilizar la tool
