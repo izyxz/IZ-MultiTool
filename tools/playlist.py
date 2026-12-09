@@ -19,8 +19,7 @@ menu2 = """
 """
 
 def show_menu():
-    print(f"\033[31m{menu}")
-    print(f"{menu2}")
+    gradient_print(menu, menu2, start_color=(0,0,0), end_color=(255,255,255))
 
 time.sleep(1)
 webbrowser.open('https://open.spotify.com/playlist/3UzUHqz8FfMhloxpQ3EU6k?si=bce7be7b3ffe4778')
@@ -32,7 +31,7 @@ def main():
         try:
             choice = int(input('Choise >> '))
             if choice == 0:
-                os.system('python IZ-Tool.py')
+                os.system('python IZ_Tool.py')
                 break
             else:
                 print("\033[31m[!] >\033[0m Invalid choice \033[31m< [!]\033[0m")
