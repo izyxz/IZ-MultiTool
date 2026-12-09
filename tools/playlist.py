@@ -32,7 +32,7 @@ def main():
         try:
             choice = int(input('Choise >> '))
             if choice == 0:
-                os.system('python Zydr3x-Tool.py')
+                os.system('python IZ-Tool.py')
                 break
             else:
                 print("\033[31m[!] >\033[0m Invalid choice \033[31m< [!]\033[0m")
